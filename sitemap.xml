@@ -12,7 +12,11 @@
      copy one block, from <url> to </url>, and change the address inside it.
   2. You remove a page: delete its block.
   3. The site moves to a new address: change  https://flowstatejo.com
-     in every block below, and in the file robots.txt.
+     in every block below, in the file robots.txt, and near the top of
+     every .html page (OFFICIAL ADDRESS, LINK PREVIEW and, on a job page,
+     GOOGLE JOB LISTING).
+  4. You change the text of a job page: put that day's date in the job's
+     <lastmod> line (year-month-day). Google then reads the page again sooner.
 
   The "Page not found" page (404.html) is left out on purpose.
 -->
@@ -31,6 +35,7 @@
   <!-- Job page: Sales Opener -->
   <url>
     <loc>https://flowstatejo.com/job-sales-opener</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
 
   <!-- FAQ -->
