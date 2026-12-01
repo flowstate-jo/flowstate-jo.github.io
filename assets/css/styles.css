@@ -741,6 +741,14 @@ strong {
   font-size: 1.25rem;
 }
 
+/* When the box names more than one job: a thin line between the job titles,
+   so they do not read as one long title */
+.card.role-spotlight h3 + h3 {
+  margin-top: 0.8rem;
+  padding-top: 0.8rem;
+  border-top: 1px solid #262626;
+}
+
 /* The big yellow figure: "3,000+ JOD" */
 .role-spotlight .role-pay {
   margin: 1rem 0;
@@ -1310,7 +1318,14 @@ strong {
   color: var(--color-text-muted);
 }
 
-/* ---------- A job's own page (for example job-remote-sales-rep.html) ---------- */
+/* ---------- A job's own page (job-sales-opener.html) ---------- */
+
+/* The job title at the top of a job page. Job titles can contain long words
+   ("Representative"), so on phones this title is a little smaller than the
+   titles of the other pages. That keeps every word in one piece. */
+.page-hero h1.job-title {
+  font-size: clamp(1.35rem, 7vw, 3.6rem);
+}
 
 /* "All open roles" link at the top of a job page */
 .back-link {

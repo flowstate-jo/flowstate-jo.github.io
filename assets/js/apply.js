@@ -1,10 +1,13 @@
 /* ============================================================================
    FLOW STATE — apply.js
-   Runs the application form on a job page (for example job-remote-sales-rep.html):
+   Runs the application form on a job page (job-sales-opener.html):
      1. Prepares the form (country codes, date limits, recorder)
      2. Checks every field and shows clear error messages
      3. Sends the application (with the CV and the recording) to Google Apps Script
      4. Shows the "Application received" message
+
+   The same form is used on every job page. The job's name is read from the
+   page's main heading and sent along, so you can tell the applications apart.
 
    To change limits (file sizes, recording length, minimum age) edit
    assets/js/config.js — not this file.
@@ -31,6 +34,11 @@
   var MAX_RECORDING_SECONDS = config.MAX_RECORDING_SECONDS || 120;
   var MIN_RECORDING_SECONDS = config.MIN_RECORDING_SECONDS || 0;
   var MIN_AGE = config.MIN_AGE || 0;
+
+  // Which job this page is for: the page's main heading, for example "Sales Opener".
+  // It is sent with the application, so the email and the sheet name the job.
+  var jobHeading = document.querySelector('h1');
+  var JOB_TITLE = jobHeading ? jobHeading.textContent.replace(/\s+/g, ' ').trim() : '';
 
   var triedToSubmit = false;   // error messages only appear after the first attempt
   var sending = false;
@@ -338,6 +346,7 @@
     ]).then(function (files) {
       return {
         formType: 'application',
+        role: JOB_TITLE,                                      // the job this page is for
         firstName: values.firstName,
         lastName: values.lastName,
         email: values.email,
