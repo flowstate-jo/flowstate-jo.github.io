@@ -57,7 +57,7 @@
       </nav>
 
       <div class="header-actions">
-        <a class="btn btn-primary btn-small" href="job-remote-sales-rep.html#apply"><span>Apply<span class="hide-narrow"> Now</span></span></a>
+        <a class="btn btn-primary btn-small" href="job-sales-opener.html#apply"><span>Apply<span class="hide-narrow"> Now</span></span></a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
           <span class="nav-toggle-bars" aria-hidden="true"></span>
           <span class="visually-hidden">Menu</span>
@@ -83,12 +83,13 @@
     <!-- ======================================================================
          OPEN ROLES — the list of jobs
          Each job is one block. It starts with  <li class="role-card">  and
-         ends with  </li> . The numbers (01, 02…) and the "1 open role · 3 closed"
+         ends with  </li> . The numbers (01, 02…) and the "1 open role"
          line above the list update by themselves.
 
          - To change what a job's box says: edit the text.
          - To add a job:
-             1. In the live-site folder, make a copy of job-remote-sales-rep.html,
+             1. In the live-site folder, make a copy of
+                job-sales-opener.html,
                 give the copy a new name (for example job-team-lead.html) and
                 edit its text.
              2. Below, copy a whole block (from <li class="role-card"> to </li>),
@@ -106,17 +107,21 @@
       <div class="container">
 
         <!-- This line counts the jobs below by itself. No need to edit it. -->
-        <p class="roles-count" id="roles-count" data-role-count>1 open role · 3 closed</p>
+        <p class="roles-count" id="roles-count" data-role-count>1 open role</p>
 
         <ul class="role-list" role="list">
 
-          <!-- ---------------- JOB: Remote Sales Rep ---------------- -->
+          <!-- ---------------- JOB: Sales Opener ---------------- -->
           <li class="role-card">
             <p class="role-labels"><span class="role-status">Hiring now</span> <span>Sales</span></p>
-            <h2 class="role-title"><a class="role-link" href="job-remote-sales-rep.html">Remote Sales Rep</a></h2>
+            <!-- The job title. "&nbsp;" is a space that never breaks: on narrow screens it keeps the dash
+                 at the end of the first line ("Sales Opener -") instead of at the start of the second. -->
+            <h2 class="role-title"><a class="role-link" href="job-sales-opener.html">Sales Opener&nbsp;- Remote</a></h2>
             <p class="role-summary">
-              Pitch and sell our clients’ products to US businesses — from home,
-              as part of Flow State’s Amman-based team.
+              Our Sales Openers will be the first point of
+              contact for potential clients: reaching out by phone and email,
+              sparking interest in our product, and booking qualified demos for
+              our Account Executives to close.
             </p>
             <ul class="chips" aria-label="Key facts about the job">
               <li>Remote</li>
@@ -131,40 +136,24 @@
           </li>
 
           <!-- ==================================================================
-               CLOSED ROLES — shown in the list, but nobody can apply for them.
-               A closed role is greyed out, has no page of its own and cannot be
-               clicked. What makes it "closed" is the word  is-closed  in its
-               first line.
+               CLOSED ROLES — there are none in the list right now.
+               A closed role is shown in the list, but nobody can apply for it:
+               it is greyed out, has no page of its own and cannot be clicked.
+               What makes it "closed" is the word  is-closed  in its first line.
 
-               - To change one: edit the job title, or the small label ("Support").
-               - To add one: copy a whole block (from <li class="role-card is-closed">
-                 to </li>), paste it under the last one and change the title.
+               - To add one: copy the five lines below (from <li ...> to </li>),
+                 paste them just above the  </ul>  line further down, and change
+                 the job title and the small label ("Sales").
+
+                   <li class="role-card is-closed">
+                     <p class="role-labels"><span class="role-status">Closed</span> <span>Sales</span></p>
+                     <h2 class="role-title">Job title</h2>
+                     <p class="role-summary">Not accepting applications.</p>
+                     <span class="role-closed-tag" aria-hidden="true">Closed</span>
+                   </li>
+
                - To remove one: delete its whole block.
                ================================================================== -->
-
-          <!-- ---------------- CLOSED: Customer Service Representative ---------------- -->
-          <li class="role-card is-closed">
-            <p class="role-labels"><span class="role-status">Closed</span> <span>Support</span></p>
-            <h2 class="role-title">Customer Service Representative</h2>
-            <p class="role-summary">Not accepting applications.</p>
-            <span class="role-closed-tag" aria-hidden="true">Closed</span>
-          </li>
-
-          <!-- ---------------- CLOSED: Quality Control Specialist ---------------- -->
-          <li class="role-card is-closed">
-            <p class="role-labels"><span class="role-status">Closed</span> <span>Quality</span></p>
-            <h2 class="role-title">Quality Control Specialist</h2>
-            <p class="role-summary">Not accepting applications.</p>
-            <span class="role-closed-tag" aria-hidden="true">Closed</span>
-          </li>
-
-          <!-- ---------------- CLOSED: Sales Team Leader ---------------- -->
-          <li class="role-card is-closed">
-            <p class="role-labels"><span class="role-status">Closed</span> <span>Sales</span></p>
-            <h2 class="role-title">Sales Team Leader</h2>
-            <p class="role-summary">Not accepting applications.</p>
-            <span class="role-closed-tag" aria-hidden="true">Closed</span>
-          </li>
 
         </ul>
 

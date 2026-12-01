@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  SITEMAP: a list of the pages on the Flow State website, for Google and
+  other search engines. Visitors never see this file.
+
+  The addresses below have no ".html" at the end (for example /careers and
+  not /careers.html). That is how the menu links work on flowstatejo.com,
+  so the sitemap uses the same addresses.
+
+  WHEN TO EDIT IT
+  1. You add a page (for example a new job page):
+     copy one block, from <url> to </url>, and change the address inside it.
+  2. You remove a page: delete its block.
+  3. The site moves to a new address: change  https://flowstatejo.com
+     in every block below, and in the file robots.txt.
+
+  The "Page not found" page (404.html) is left out on purpose.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Home -->
+  <url>
+    <loc>https://flowstatejo.com/</loc>
+  </url>
+
+  <!-- Careers: the list of open roles -->
+  <url>
+    <loc>https://flowstatejo.com/careers</loc>
+  </url>
+
+  <!-- Job page: Sales Opener -->
+  <url>
+    <loc>https://flowstatejo.com/job-sales-opener</loc>
+  </url>
+
+  <!-- FAQ -->
+  <url>
+    <loc>https://flowstatejo.com/faq</loc>
+  </url>
+
+  <!-- Contact -->
+  <url>
+    <loc>https://flowstatejo.com/contact</loc>
+  </url>
+
+</urlset>

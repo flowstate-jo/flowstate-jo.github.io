@@ -1,0 +1,8 @@
+# This file tells search engines (Google, Bing and others) that they may read
+# the whole site, and where to find the list of pages (the sitemap).
+# If the site moves to a new address, change the address in the last line.
+
+User-agent: *
+Allow: /
+
+Sitemap: https://flowstatejo.com/sitemap.xml
