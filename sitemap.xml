@@ -27,6 +27,11 @@
     <loc>https://flowstatejo.com/</loc>
   </url>
 
+  <!-- How it works -->
+  <url>
+    <loc>https://flowstatejo.com/how-it-works</loc>
+  </url>
+
   <!-- Careers: the list of open roles -->
   <url>
     <loc>https://flowstatejo.com/careers</loc>
@@ -46,6 +51,16 @@
   <!-- Contact -->
   <url>
     <loc>https://flowstatejo.com/contact</loc>
+  </url>
+
+  <!-- Privacy Policy -->
+  <url>
+    <loc>https://flowstatejo.com/privacy</loc>
+  </url>
+
+  <!-- Terms of Use -->
+  <url>
+    <loc>https://flowstatejo.com/terms</loc>
   </url>
 
 </urlset>

@@ -109,8 +109,10 @@
   <!-- ======================================================================
        HEADER — this block is the same on every page.
        If you change it here, make the same change in the other .html files.
-       One difference on a job page: the "Apply Now" button jumps to the form
-       further down this page (on the other pages it opens this page's form).
+       One difference on the two hiring pages (careers.html and this page):
+       the yellow button says "Apply Now". Here it jumps to the form further
+       down this page. On the other pages it says "Let's talk" and opens the
+       Contact page.
        ====================================================================== -->
   <header class="site-header">
     <div class="container header-inner">
@@ -123,8 +125,9 @@
       <nav id="site-nav" class="site-nav" aria-label="Main menu">
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="careers.html" aria-current="true">Careers</a></li>
+          <li><a href="how-it-works.html">How it works</a></li>
           <li><a href="faq.html">FAQ</a></li>
+          <li><a href="careers.html" aria-current="true">Careers</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
@@ -168,7 +171,7 @@
         </ul>
         <div class="btn-row" style="margin-top: 1.75rem;">
           <a class="btn btn-primary" href="#apply">Apply Now</a>
-          <a class="btn btn-ghost" href="faq.html">Read the FAQ</a>
+          <a class="btn btn-ghost" href="careers.html#questions">Read the FAQ</a>
         </div>
       </div>
     </section>
@@ -285,7 +288,7 @@
         <noscript>
           <div class="notice notice-error">
             This form needs JavaScript. Please switch JavaScript on in your browser,
-            or email your CV to <a href="mailto:austin@velarya.com">austin@velarya.com</a>.
+            then reload this page.
           </div>
         </noscript>
 
@@ -484,7 +487,8 @@
           <div class="field">
             <label class="checkbox">
               <input type="checkbox" id="consent" name="consent" required aria-describedby="consent-error">
-              <span>I agree that Flow State may store and use my information to review my application.</span>
+              <!-- The link opens the Privacy Policy in a new tab, so nothing typed into the form is lost -->
+              <span>I agree that Flow State may store and use my information to review my application, as explained in the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy<span class="visually-hidden"> (opens in a new tab)</span></a>.</span>
             </label>
             <p class="field-error" id="consent-error" hidden></p>
           </div>
@@ -510,8 +514,8 @@
             you by email or phone about the next step.
           </p>
           <div class="btn-row" style="justify-content: center; margin-top: 1.5rem;">
-            <a class="btn btn-ghost" href="index.html">Back to home</a>
-            <a class="btn btn-ghost" href="faq.html">Read the FAQ</a>
+            <a class="btn btn-ghost" href="careers.html">All open roles</a>
+            <a class="btn btn-ghost" href="careers.html#questions">Read the FAQ</a>
           </div>
         </div>
 
@@ -529,15 +533,17 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <img src="assets/img/logo-mark.png" alt="Flow State" width="279" height="160" loading="lazy">
-          <p>B2B sales outsourcing, based in Amman, Jordan. We pitch and sell our clients’ products to US businesses.</p>
+          <!-- LEGAL SMALL PRINT: general wording, not checked by a lawyer. It is the same on every page. -->
+          <p style="font-size: 0.85rem; line-height: 1.55;">All rights reserved. The Flow State name and logo may not be used without permission. The information on this website is for general information only and may change without notice.</p>
         </div>
 
         <nav aria-label="Footer menu">
           <h2>Explore</h2>
           <ul class="footer-links">
             <li><a href="index.html">Home</a></li>
-            <li><a href="careers.html">Careers</a></li>
+            <li><a href="how-it-works.html">How it works</a></li>
             <li><a href="faq.html">FAQ</a></li>
+            <li><a href="careers.html">Careers</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </nav>
@@ -564,6 +570,8 @@
 
       <div class="footer-bottom">
         <p>© <span data-year>2026</span> Flow State · Amman, Jordan</p>
+        <!-- LEGAL LINKS: the two legal pages -->
+        <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></p>
       </div>
     </div>
   </footer>

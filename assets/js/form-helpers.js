@@ -145,9 +145,16 @@ window.FlowState = window.FlowState || {};
   FS.messages = {
     notConnected: 'This form is not connected yet, so nothing can be sent. ' +
       'Site owner: follow google-apps-script/README.md, then paste your Web App URL into assets/js/config.js.',
+    // No email address is shown on the website, so this message sends people
+    // to the Contact page instead. On the Contact page itself (both of its
+    // forms) there is nowhere else to send them, so there it only asks them
+    // to try again later.
     sendFailed: function () {
+      var onContactPage = !!document.getElementById('contact-form');
       return 'Sorry, we could not send your form. Please check your internet connection and try again. ' +
-        'If it keeps happening, email us at ' + (config.CONTACT_EMAIL || 'our HR team') + '.';
+        (onContactPage
+          ? 'If it keeps happening, please try again later.'
+          : 'If it keeps happening, send us a message through the Contact page.');
     }
   };
 

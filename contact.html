@@ -6,7 +6,7 @@
 
   <!-- PAGE TITLE + DESCRIPTION (shown in Google results and browser tabs) -->
   <title>Contact Flow State — Amman, Jordan</title>
-  <meta name="description" content="Get in touch with Flow State, a B2B sales outsourcing company based in Amman, Jordan. Send us a message and we'll get back to you.">
+  <meta name="description" content="Get in touch with Flow State, a provider of BPO call center solutions based in Amman, Jordan. Send us a message and we'll get back to you.">
   <meta name="theme-color" content="#000000">
 
   <!-- THIS PAGE'S OFFICIAL ADDRESS. It tells Google which address to list when
@@ -20,7 +20,7 @@
   <meta property="og:site_name" content="Flow State">
   <meta property="og:url" content="https://flowstatejo.com/contact">
   <meta property="og:title" content="Contact Flow State">
-  <meta property="og:description" content="B2B sales outsourcing based in Amman, Jordan. Send us a message.">
+  <meta property="og:description" content="BPO call center solutions from Amman, Jordan. Tell us what you'd like to hand over.">
   <meta property="og:image" content="https://flowstatejo.com/assets/img/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -45,6 +45,8 @@
   <!-- ======================================================================
        HEADER — this block is the same on every page.
        If you change it here, make the same change in the other .html files.
+       One difference: on the two hiring pages (careers.html and the job page)
+       the yellow button says "Apply Now" instead of "Let's talk".
        ====================================================================== -->
   <header class="site-header">
     <div class="container header-inner">
@@ -57,14 +59,15 @@
       <nav id="site-nav" class="site-nav" aria-label="Main menu">
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="careers.html">Careers</a></li>
+          <li><a href="how-it-works.html">How it works</a></li>
           <li><a href="faq.html">FAQ</a></li>
+          <li><a href="careers.html">Careers</a></li>
           <li><a href="contact.html" aria-current="page">Contact</a></li>
         </ul>
       </nav>
 
       <div class="header-actions">
-        <a class="btn btn-primary btn-small" href="job-sales-opener.html#apply"><span>Apply<span class="hide-narrow"> Now</span></span></a>
+        <a class="btn btn-primary btn-small" href="contact.html"><span><span class="hide-narrow">Let’s </span>Talk</span></a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
           <span class="nav-toggle-bars" aria-hidden="true"></span>
           <span class="visually-hidden">Menu</span>
@@ -80,30 +83,51 @@
       <div class="container">
         <p class="eyebrow">Contact us</p>
         <h1>Let’s talk</h1>
-        <p class="lead">Have a question about working with us, or want Flow State to sell your product in the US? Send us a message.</p>
+        <p class="lead">Want to work with us, or have a question about a job? Choose the form that fits, and we’ll get back to you.</p>
       </div>
     </section>
 
     <section class="section" style="padding-top: 1rem;">
       <div class="container contact-layout">
 
-        <!-- ====================== CONTACT FORM ======================
-             Sent to your Google Apps Script (see google-apps-script/README.md).
+        <!-- ====================== THE TWO CONTACT FORMS ======================
+             This page has TWO forms, and a switch above them that chooses
+             which one is shown:
+               1. For businesses   (name, company, work email, message)
+               2. For job seekers  (name, email, question)
+             Both are sent to your Google Apps Script (see
+             google-apps-script/README.md) and arrive in the same inbox and
+             the same "Messages" tab of your sheet. The first line of each
+             message says which form it came from ("Form: For businesses" or
+             "Form: For job seekers"), and the business form adds a
+             "Company: ..." line. Nothing had to change in Google.
              You can edit the visible wording. Please do NOT change anything
-             inside  id="..."  or  name="..."  -->
+             inside  id="..."  or  name="..."  or  value="..."  -->
         <div>
+         <div id="contact-forms">
           <div id="form-not-connected" class="notice notice-error" role="alert" hidden></div>
 
           <noscript>
             <div class="notice notice-error">
               This form needs JavaScript. Please switch JavaScript on in your browser,
-              or email us at <a href="mailto:austin@velarya.com">austin@velarya.com</a>.
+              then reload this page.
             </div>
           </noscript>
 
+          <!-- THE SWITCH. A link that ends in #careers (contact.html#careers)
+               opens this page with the job seekers' form already chosen. -->
+          <fieldset class="field contact-chooser">
+            <legend>I’m getting in touch as</legend>
+            <div class="segmented">
+              <label><input type="radio" name="contactType" value="business" checked><span>A business</span></label>
+              <label><input type="radio" name="contactType" value="careers"><span>A job seeker</span></label>
+            </div>
+          </fieldset>
+
+          <!-- ====================== FORM 1: FOR BUSINESSES ====================== -->
           <form id="contact-form" class="form-card" novalidate>
-            <h2 style="font-size: 1.25rem;">Send us a message</h2>
-            <p class="muted" style="margin-bottom: 1.5rem;">All fields are required.</p>
+            <h2 style="font-size: 1.25rem;">For businesses</h2>
+            <p class="muted" style="margin-bottom: 1.5rem;">Looking for BPO call center solutions? Tell us what you’d like to hand over. All fields are required.</p>
 
             <!-- Spam trap: hidden from real visitors. Leave as it is. -->
             <div class="hp-field" aria-hidden="true">
@@ -118,14 +142,21 @@
             </div>
 
             <div class="field">
-              <label for="email">Email address</label>
+              <label for="company">Company</label>
+              <input class="input" type="text" id="company" name="company" autocomplete="organization" maxlength="100" required aria-describedby="company-error">
+              <p class="field-error" id="company-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="email">Work email</label>
               <input class="input" type="email" id="email" name="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="120" required aria-describedby="email-error">
               <p class="field-error" id="email-error" hidden></p>
             </div>
 
             <div class="field">
-              <label for="message">Message</label>
-              <textarea class="input" id="message" name="message" rows="6" maxlength="3000" required aria-describedby="message-error"></textarea>
+              <label for="message">What would you like to hand over?</label>
+              <textarea class="input" id="message" name="message" rows="6" maxlength="2800" required aria-describedby="message-hint message-error"></textarea>
+              <p class="hint" id="message-hint">A few sentences is enough. We’ll ask for the details when we talk.</p>
               <p class="field-error" id="message-error" hidden></p>
             </div>
 
@@ -134,6 +165,45 @@
               <button type="submit" class="btn btn-primary btn-large" id="contact-submit">Send message</button>
             </div>
           </form>
+
+          <!-- ====================== FORM 2: FOR JOB SEEKERS ======================
+               For questions about a job or an application. It is NOT the job
+               application itself: that form is on each job's own page.
+               It stays hidden until "A job seeker" is chosen on the switch. -->
+          <form id="careers-contact-form" class="form-card" novalidate hidden>
+            <h2 style="font-size: 1.25rem;">For job seekers</h2>
+            <p class="muted" style="margin-bottom: 1.5rem;">Have a question about a job or your application? Ask us here. To apply, please use the application form on the <a href="careers.html">job’s own page</a>. All fields are required.</p>
+
+            <!-- Spam trap: hidden from real visitors. Leave as it is. -->
+            <div class="hp-field" aria-hidden="true">
+              <label for="careers-favorite-color">Leave this field empty</label>
+              <input type="text" id="careers-favorite-color" name="favorite_color" tabindex="-1" autocomplete="off">
+            </div>
+
+            <div class="field">
+              <label for="careers-name">Your name</label>
+              <input class="input" type="text" id="careers-name" name="name" autocomplete="name" maxlength="100" required aria-describedby="careers-name-error">
+              <p class="field-error" id="careers-name-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="careers-email">Email address</label>
+              <input class="input" type="email" id="careers-email" name="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="120" required aria-describedby="careers-email-error">
+              <p class="field-error" id="careers-email-error" hidden></p>
+            </div>
+
+            <div class="field">
+              <label for="careers-message">Your question</label>
+              <textarea class="input" id="careers-message" name="message" rows="6" maxlength="2800" required aria-describedby="careers-message-error"></textarea>
+              <p class="field-error" id="careers-message-error" hidden></p>
+            </div>
+
+            <div class="form-actions">
+              <div id="careers-contact-status" class="notice" hidden></div>
+              <button type="submit" class="btn btn-primary btn-large" id="careers-contact-submit">Send message</button>
+            </div>
+          </form>
+         </div>
 
           <!-- Shown after the message has been sent successfully -->
           <div id="contact-success" class="success-panel" tabindex="-1" hidden>
@@ -157,10 +227,6 @@
               <dd>Amman, Jordan</dd>
             </div>
             <div>
-              <dt>Email</dt>
-              <dd><a href="mailto:hr@velarya.com">hr@velarya.com</a></dd>
-            </div>
-            <div>
               <dt>Follow us</dt>
               <dd>
                 <a href="https://www.linkedin.com/company/flow-stateos" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
@@ -170,7 +236,7 @@
             </div>
           </dl>
           <p class="muted" style="margin-bottom: 1rem;">Looking for a job? Please use the application form — it goes straight to our hiring team.</p>
-          <a class="btn btn-primary" href="job-sales-opener.html#apply" style="width: 100%;">Apply Now</a>
+          <a class="btn btn-ghost" href="careers.html" style="width: 100%;">See open roles</a>
         </aside>
 
       </div>
@@ -187,15 +253,17 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <img src="assets/img/logo-mark.png" alt="Flow State" width="279" height="160" loading="lazy">
-          <p>B2B sales outsourcing, based in Amman, Jordan. We pitch and sell our clients’ products to US businesses.</p>
+          <!-- LEGAL SMALL PRINT: general wording, not checked by a lawyer. It is the same on every page. -->
+          <p style="font-size: 0.85rem; line-height: 1.55;">All rights reserved. The Flow State name and logo may not be used without permission. The information on this website is for general information only and may change without notice.</p>
         </div>
 
         <nav aria-label="Footer menu">
           <h2>Explore</h2>
           <ul class="footer-links">
             <li><a href="index.html">Home</a></li>
-            <li><a href="careers.html">Careers</a></li>
+            <li><a href="how-it-works.html">How it works</a></li>
             <li><a href="faq.html">FAQ</a></li>
+            <li><a href="careers.html">Careers</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </nav>
@@ -222,6 +290,8 @@
 
       <div class="footer-bottom">
         <p>© <span data-year>2026</span> Flow State · Amman, Jordan</p>
+        <!-- LEGAL LINKS: the two legal pages -->
+        <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></p>
       </div>
     </div>
   </footer>

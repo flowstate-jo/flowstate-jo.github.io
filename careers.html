@@ -45,6 +45,9 @@
   <!-- ======================================================================
        HEADER — this block is the same on every page.
        If you change it here, make the same change in the other .html files.
+       One difference: on the two hiring pages (this page and the job page)
+       the yellow button says "Apply Now". On the other pages it says
+       "Let's talk" and opens the Contact page.
        ====================================================================== -->
   <header class="site-header">
     <div class="container header-inner">
@@ -57,8 +60,9 @@
       <nav id="site-nav" class="site-nav" aria-label="Main menu">
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="careers.html" aria-current="page">Careers</a></li>
+          <li><a href="how-it-works.html">How it works</a></li>
           <li><a href="faq.html">FAQ</a></li>
+          <li><a href="careers.html" aria-current="page">Careers</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
       </nav>
@@ -174,9 +178,137 @@
         <p class="role-empty">New roles are listed here as soon as they open.</p>
 
         <p class="roles-help">
-          Questions before you apply? <a href="faq.html">Read the FAQ</a> or
-          <a href="contact.html">send us a message</a>.
+          Questions before you apply? <a href="#questions">Read the answers below</a> or
+          <a href="contact.html#careers">send us a message</a>.
         </p>
+
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         QUESTIONS ABOUT WORKING HERE
+         In this business version of the site, the FAQ page (faq.html) is for
+         companies. The questions for people looking for a job were moved
+         here, with the same answers as on the live site.
+         Each question is one block, from <details ...> to </details>:
+         edit the text, copy a block to add a question, or delete a block.
+         If a detail changes (hours, pay, location...), update it here AND in
+         the job description in job-sales-opener.html.
+         ====================================================================== -->
+    <section class="section" id="questions" aria-labelledby="questions-heading" style="padding-top: 0;">
+      <div class="container container-narrow">
+
+        <div class="section-head">
+          <p class="eyebrow">Questions</p>
+          <h2 id="questions-heading">Before you apply</h2>
+          <p class="lead">Common questions about working at Flow State and joining the team. Tap a question to see the answer.</p>
+        </div>
+
+        <!-- ---------------- GROUP 1 ---------------- -->
+        <div class="faq-group">
+          <h2>Working at Flow State</h2>
+
+          <details class="faq-item">
+            <summary>Is the work fully remote?</summary>
+            <div class="faq-answer">
+              <p>Yes. We work fully remotely — you work from home and don’t need to travel to an office.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do I need to live in Jordan?</summary>
+            <div class="faq-answer">
+              <p>No. We’re based in Amman, but we work remotely, so anyone can apply.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What are the working hours?</summary>
+            <div class="faq-answer">
+              <p>There are no fixed working hours. We work remotely and pay on commission and bonuses, so you can work whenever suits you, as long as you hit your weekly and monthly targets.</p>
+              <p>Bear in mind that our customers are US businesses, so your calls need to reach them during their business day.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How is pay structured?</summary>
+            <div class="faq-answer">
+              <p>Pay is commission only: you get paid for every closed deal, and there is no fixed base salary. On top of your commission, we pay weekly and monthly bonuses. Top performers can earn 3,000+ JOD a month.</p>
+              <p>We’ll go through the full details with you during the interview.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Is training provided?</summary>
+            <div class="faq-answer">
+              <p>Yes. New team members are trained on the product they’ll be selling and on our sales process before they start speaking to customers.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What equipment do I need?</summary>
+            <div class="faq-answer">
+              <p>A reliable computer or laptop, a stable internet connection, a headset with a microphone and a quiet place to work. You’ll need to provide these yourself.</p>
+            </div>
+          </details>
+        </div>
+
+        <!-- ---------------- GROUP 2 ---------------- -->
+        <div class="faq-group" style="margin-bottom: 0;">
+          <h2>Joining the team</h2>
+
+          <details class="faq-item">
+            <summary>Do I need sales experience?</summary>
+            <div class="faq-answer">
+              <p>Not necessarily. Experience in sales, customer service or a call centre helps, but what matters most is strong English, a positive attitude and the motivation to learn.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How good does my English need to be?</summary>
+            <div class="faq-answer">
+              <p>You’ll speak with US businesses every day, so you need to be comfortable holding a professional conversation in English. That’s why we ask for a short voice recording — it lets us hear how you naturally speak. It doesn’t have to be perfect; we’re listening for clear, confident English.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do I apply?</summary>
+            <div class="faq-answer">
+              <p>Choose a role in the <a href="#open-roles">list above</a> and fill in its application form. You’ll need your CV (PDF or Word) and a short voice recording of you reading a paragraph in English. It takes about five minutes.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How does the voice recording work?</summary>
+            <div class="faq-answer">
+              <p>The application form shows a short paragraph. Read it out loud and record yourself directly in your browser — you can listen back and record again as many times as you like. If you prefer, you can upload an audio file instead (MP3, M4A, WAV or WebM).</p>
+              <p>Tip: find a quiet room, hold your phone or microphone close, and speak at your natural pace.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>The recorder isn’t working. What can I do?</summary>
+            <div class="faq-answer">
+              <p>First, make sure you choose “Allow” when your browser asks to use the microphone. If you opened this site inside an app such as Instagram or LinkedIn, open it in Chrome or Safari instead.</p>
+              <p>You can also record yourself with your phone’s voice recorder app and choose “Upload a file” on the form. Still stuck? <a href="contact.html#careers">Send us a message</a>.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What happens after I apply?</summary>
+            <div class="faq-answer">
+              <p>Our team reviews your application and listens to your recording. If your profile is a good match, we’ll contact you by email or phone to arrange an interview. We aim to get back to shortlisted candidates within 5 working days.</p>
+              <p>In the interview we’ll tell you about the product you’d be selling. If you’re accepted, a second meeting covers the product and your training in detail.</p>
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What do you do with my information?</summary>
+            <div class="faq-answer">
+              <p>We use your details, CV and voice recording only to review your application. If you’d like us to delete your information, <a href="contact.html#careers">send us a message</a>.</p>
+            </div>
+          </details>
+        </div>
 
       </div>
     </section>
@@ -192,15 +324,17 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <img src="assets/img/logo-mark.png" alt="Flow State" width="279" height="160" loading="lazy">
-          <p>B2B sales outsourcing, based in Amman, Jordan. We pitch and sell our clients’ products to US businesses.</p>
+          <!-- LEGAL SMALL PRINT: general wording, not checked by a lawyer. It is the same on every page. -->
+          <p style="font-size: 0.85rem; line-height: 1.55;">All rights reserved. The Flow State name and logo may not be used without permission. The information on this website is for general information only and may change without notice.</p>
         </div>
 
         <nav aria-label="Footer menu">
           <h2>Explore</h2>
           <ul class="footer-links">
             <li><a href="index.html">Home</a></li>
-            <li><a href="careers.html">Careers</a></li>
+            <li><a href="how-it-works.html">How it works</a></li>
             <li><a href="faq.html">FAQ</a></li>
+            <li><a href="careers.html">Careers</a></li>
             <li><a href="contact.html">Contact</a></li>
           </ul>
         </nav>
@@ -227,6 +361,8 @@
 
       <div class="footer-bottom">
         <p>© <span data-year>2026</span> Flow State · Amman, Jordan</p>
+        <!-- LEGAL LINKS: the two legal pages -->
+        <p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Use</a></p>
       </div>
     </div>
   </footer>

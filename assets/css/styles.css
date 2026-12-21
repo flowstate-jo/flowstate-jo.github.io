@@ -460,8 +460,11 @@ strong {
 }
 
 /* On wide screens the yellow line is its own small bar, so it can glide from
-   one menu item to the next when the page changes (see section 14). */
-@media (min-width: 860px) {
+   one menu item to the next when the page changes (see section 14).
+   BUSINESS VERSION: the top menu has five links here (four on the live site),
+   so it needs a little more room. This number and the one in "Phones and
+   small tablets" below are 900 and 899 instead of 860 and 859. */
+@media (min-width: 900px) {
   .site-nav a[aria-current] {
     position: relative;
     text-decoration: none;
@@ -531,7 +534,7 @@ strong {
 .nav-toggle[aria-expanded="true"] .nav-toggle-bars::after { transform: translateY(-6px) rotate(-45deg); }
 
 /* Phones and small tablets: the links move into a drop-down menu */
-@media (max-width: 859px) {
+@media (max-width: 899px) {
   .js .nav-toggle {
     display: inline-flex;
   }
@@ -581,7 +584,8 @@ strong {
 }
 
 /* Small phones: tighten the header so everything fits on one line.
-   The yellow button reads "Apply" instead of "Apply Now". */
+   The yellow button reads "Talk" instead of "Let's talk"
+   (and "Apply" instead of "Apply Now" on the two hiring pages). */
 @media (max-width: 440px) {
   .brand img { height: 30px; }
   .brand-name { font-size: 0.85rem; }
@@ -2167,6 +2171,27 @@ input[type="date"].input::-webkit-date-and-time-value {
   margin: 0;
 }
 
+/* BUSINESS VERSION: the bottom line has the copyright on the left and the two
+   legal links (Privacy Policy, Terms of Use) on the right. On phones the
+   links drop underneath. */
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+}
+
+.footer-bottom a {
+  display: inline-block;
+  padding-block: 0.35rem;
+  color: var(--color-text-muted);
+}
+
+.footer-bottom a:hover,
+.footer-bottom a[aria-current] {
+  color: var(--color-text);
+}
+
 
 /* ==========================================================================
    13. SMALL EXTRAS
@@ -2190,6 +2215,28 @@ mark.confirm:empty {
   display: none;
 }
 
+/* Legal pages (privacy.html and terms.html): plain text under small headings */
+.legal-text h2 {
+  margin-top: 2.2rem;
+  font-size: clamp(1.15rem, 3.4vw, 1.45rem);
+}
+
+.legal-text p,
+.legal-text li {
+  color: #dddddd;
+}
+
+.legal-text .check-list {
+  margin-bottom: 1em;
+}
+
+/* The "Last updated" line at the top of a legal page */
+.legal-text .legal-updated {
+  margin-bottom: 0;
+  color: var(--color-text-muted);
+  font-size: 0.92rem;
+}
+
 /* Contact page */
 .contact-layout {
   display: grid;
@@ -2206,6 +2253,18 @@ mark.confirm:empty {
 
 .contact-info h2 {
   font-size: 1.15rem;
+}
+
+/* BUSINESS VERSION: the switch above the two contact forms
+   ("A business" / "A job seeker"). It needs JavaScript, so it is hidden when
+   JavaScript is switched off (the forms cannot be sent then anyway). */
+.contact-chooser .segmented {
+  max-width: 28rem;
+  margin-bottom: 0;
+}
+
+html:not(.js) .contact-chooser {
+  display: none;
 }
 
 .contact-info .facts dd a {
