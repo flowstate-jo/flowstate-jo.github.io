@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
   <!-- PAGE TITLE + DESCRIPTION (shown in Google results and browser tabs) -->
-  <title>Careers — Open Roles | Flow State</title>
-  <meta name="description" content="See the roles open at Flow State in Amman, Jordan. Choose a role and apply online in about 5 minutes.">
+  <title>Careers | Flow State</title>
+  <meta name="description" content="Careers at Flow State in Amman, Jordan. We have no open roles right now. New roles are listed here as soon as they open.">
   <meta name="theme-color" content="#000000">
 
   <!-- THIS PAGE'S OFFICIAL ADDRESS. It tells Google which address to list when
@@ -19,8 +19,8 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Flow State">
   <meta property="og:url" content="https://flowstatejo.com/careers">
-  <meta property="og:title" content="Careers at Flow State — open roles">
-  <meta property="og:description" content="See our open roles and apply online in about 5 minutes.">
+  <meta property="og:title" content="Careers at Flow State">
+  <meta property="og:description" content="We have no open roles right now. New roles are listed here as soon as they open.">
   <meta property="og:image" content="https://flowstatejo.com/assets/img/og-image.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
@@ -45,9 +45,11 @@
   <!-- ======================================================================
        HEADER — this block is the same on every page.
        If you change it here, make the same change in the other .html files.
-       One difference: on the two hiring pages (this page and the job page)
-       the yellow button says "Apply Now". On the other pages it says
-       "Let's talk" and opens the Contact page.
+       NO OPEN ROLES (30 December 2026): while no job is open, the yellow
+       button on this page says "Let's talk" and opens the Contact page, like
+       on the other pages. When a job opens again, change the button line
+       below back to "Apply Now", pointing at the new job page:
+         <a class="btn btn-primary btn-small" href="job-....html#apply"><span>Apply<span class="hide-narrow"> Now</span></span></a>
        ====================================================================== -->
   <header class="site-header">
     <div class="container header-inner">
@@ -68,7 +70,7 @@
       </nav>
 
       <div class="header-actions">
-        <a class="btn btn-primary btn-small" href="job-sales-opener.html#apply"><span>Apply<span class="hide-narrow"> Now</span></span></a>
+        <a class="btn btn-primary btn-small" href="contact.html"><span><span class="hide-narrow">Let’s </span>Talk</span></a>
         <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
           <span class="nav-toggle-bars" aria-hidden="true"></span>
           <span class="visually-hidden">Menu</span>
@@ -84,27 +86,39 @@
       <div class="container">
         <p class="eyebrow">Careers</p>
         <h1>Open roles</h1>
+        <!-- NO OPEN ROLES (30 December 2026). When a job opens again, put the
+             old words back: "Choose a role to see what the job involves, then
+             apply online. It takes about 5 minutes." -->
         <p class="lead">
-          Choose a role to see what the job involves, then apply online.
-          It takes about 5 minutes.
+          We’re not hiring at the moment.
         </p>
       </div>
     </section>
 
     <!-- ======================================================================
          OPEN ROLES — the list of jobs
+
+         THERE ARE NO OPEN ROLES RIGHT NOW (30 December 2026).
+         The last open job, Sales Opener, was closed on that day: its box was
+         taken out of the list below, its page (job-sales-opener.html) was
+         removed from the site and from sitemap.xml, and the "Now hiring" box
+         on the Home page (index.html) was replaced.
+         With no job in the list, the line above it says "No open roles right
+         now" by itself.
+
          Each job is one block. It starts with  <li class="role-card">  and
-         ends with  </li> . The numbers (01, 02…) and the "1 open role"
-         line above the list update by themselves.
+         ends with  </li> . The numbers (01, 02…) and the count line above the
+         list ("1 open role") update by themselves.
 
          - To change what a job's box says: edit the text.
          - To add a job:
              1. In the live-site folder, make a copy of
                 job-sales-opener.html,
                 give the copy a new name (for example job-team-lead.html) and
-                edit its text.
-             2. Below, copy a whole block (from <li class="role-card"> to </li>),
-                paste it under the last one and edit the text.
+                edit its text. (That page is no longer on the site itself.
+                Its last version is in the site's history on GitHub.)
+             2. Below, copy the JOB BOX block (from <li class="role-card"> to
+                </li>), paste it just above the  </ul>  line and edit the text.
              3. In the pasted block, change the address inside href="..." to the
                 new file's name.
              4. So Google lists the new job and not the old one: at the top of
@@ -112,6 +126,11 @@
                 PREVIEW address to the new file's name and rewrite the GOOGLE
                 JOB LISTING block for the new job. Then add the page to
                 sitemap.xml.
+             5. Put back the words that were changed while no job was open.
+                Each place is marked with a "NO OPEN ROLES" note: three on
+                this page (the yellow button at the top, the text under the
+                "Open roles" heading and the "How do I apply?" answer), the
+                "Now hiring" box in index.html and two lines in contact.html.
            README.md ("Jobs") explains this in more detail.
          - To close a job: delete its whole block here, its job-....html file
            and its block in sitemap.xml.
@@ -124,33 +143,44 @@
       <div class="container">
 
         <!-- This line counts the jobs below by itself. No need to edit it. -->
-        <p class="roles-count" id="roles-count" data-role-count>1 open role</p>
+        <p class="roles-count" id="roles-count" data-role-count>No open roles right now</p>
 
         <ul class="role-list" role="list">
 
-          <!-- ---------------- JOB: Sales Opener ---------------- -->
-          <li class="role-card">
-            <p class="role-labels"><span class="role-status">Hiring now</span> <span>Sales</span></p>
-            <!-- The job title. "&nbsp;" is a space that never breaks: on narrow screens it keeps the dash
-                 at the end of the first line ("Sales Opener -") instead of at the start of the second. -->
-            <h2 class="role-title"><a class="role-link" href="job-sales-opener.html">Sales Opener&nbsp;- Remote</a></h2>
-            <p class="role-summary">
-              Our Sales Openers will be the first point of
-              contact for potential clients: reaching out by phone and email,
-              sparking interest in our product, and booking qualified demos for
-              our Account Executives to close.
-            </p>
-            <ul class="chips" aria-label="Key facts about the job">
-              <li>Remote</li>
-              <li>Flexible hours</li>
-              <li>Commission plus bonuses</li>
-            </ul>
-            <!-- The yellow button. The whole box is one link, so this is only for show: change its words if you like. -->
-            <span class="btn btn-primary role-cta" aria-hidden="true">
-              View role
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
-            </span>
-          </li>
+          <!-- ==================================================================
+               JOB BOX — there are none in the list right now.
+               This is the box of the last open job (Sales Opener), kept here
+               to copy when a job opens.
+
+               - To add a job's box: copy the lines below (from <li ...> to
+                 </li>), paste them just above the  </ul>  line further down,
+                 and change the text and the address inside href="...".
+               - In the job title, "&nbsp;" is a space that never breaks: on
+                 narrow screens it keeps the dash at the end of the first line
+                 ("Sales Opener -") instead of at the start of the second.
+               - The whole box is one link, so the yellow "View role" button
+                 is only for show: change its words if you like.
+
+                   <li class="role-card">
+                     <p class="role-labels"><span class="role-status">Hiring now</span> <span>Sales</span></p>
+                     <h2 class="role-title"><a class="role-link" href="job-sales-opener.html">Sales Opener&nbsp;- Remote</a></h2>
+                     <p class="role-summary">
+                       Our Sales Openers will be the first point of
+                       contact for potential clients: reaching out by phone and email,
+                       sparking interest in our product, and booking qualified demos for
+                       our Account Executives to close.
+                     </p>
+                     <ul class="chips" aria-label="Key facts about the job">
+                       <li>Remote</li>
+                       <li>Flexible hours</li>
+                       <li>Commission plus bonuses</li>
+                     </ul>
+                     <span class="btn btn-primary role-cta" aria-hidden="true">
+                       View role
+                       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+                     </span>
+                   </li>
+               ================================================================== -->
 
           <!-- ==================================================================
                CLOSED ROLES — there are none in the list right now.
@@ -178,7 +208,7 @@
         <p class="role-empty">New roles are listed here as soon as they open.</p>
 
         <p class="roles-help">
-          Questions before you apply? <a href="#questions">Read the answers below</a> or
+          Questions about working at Flow State? <a href="#questions">Read the answers below</a> or
           <a href="contact.html#careers">send us a message</a>.
         </p>
 
@@ -193,7 +223,8 @@
          Each question is one block, from <details ...> to </details>:
          edit the text, copy a block to add a question, or delete a block.
          If a detail changes (hours, pay, location...), update it here AND in
-         the job description in job-sales-opener.html.
+         the job description on the job's own page (job-....html), when one
+         is open.
          ====================================================================== -->
     <section class="section" id="questions" aria-labelledby="questions-heading" style="padding-top: 0;">
       <div class="container container-narrow">
@@ -274,7 +305,11 @@
           <details class="faq-item">
             <summary>How do I apply?</summary>
             <div class="faq-answer">
-              <p>Choose a role in the <a href="#open-roles">list above</a> and fill in its application form. You’ll need your CV (PDF or Word) and a short voice recording of you reading a paragraph in English. It takes about five minutes.</p>
+              <!-- NO OPEN ROLES (30 December 2026). When a job opens again, put the
+                   old first sentence back in place of the first two below:
+                   "Choose a role in the list above and fill in its application
+                   form." (with "list above" as the link to #open-roles). -->
+              <p>We have no open roles at the moment. When a role opens, it appears in the <a href="#open-roles">list above</a>: choose it and fill in its application form. You’ll need your CV (PDF or Word) and a short voice recording of you reading a paragraph in English. It takes about five minutes.</p>
             </div>
           </details>
 
